@@ -39,7 +39,7 @@
 1. Open the project folder in **Android Studio**.
 2. Wait for **Gradle sync** to finish. *(Android Studio will automatically generate `local.properties` for your local SDK path.)*
 3. Start an Android emulator (API 24+, e.g. Android 8.1 / API 27) or connect a physical Android device.
-4. Click **Run ▶**.
+4. Click **Run**.
 
 ---
 
