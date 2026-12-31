@@ -30,7 +30,6 @@
 - **Local Storage:** `SQLiteOpenHelper` (`silvercare.db`)
 - **Build System:** Gradle 9.6.0 / Android Gradle Plugin 9.5.3
 - **Compatibility:** `minSdk 24` (Android 7.0) • `targetSdk 27` (Android 8.1) • `compileSdk 37`
-- **Diagrams:** PlantUML (`conception/`)
 
 ---
 
