@@ -47,11 +47,7 @@
 
 |              Home Screen              |          Emergency Contacts           |         Medication Reminders          |            Health Journal             |
 | :-----------------------------------: | :-----------------------------------: | :-----------------------------------: | :-----------------------------------: |
-| <img width="357" height="791" alt="Screenshot 2026-12-31 104001" src="https://github.com/user-attachments/assets/6b7a7518-6887-4405-9799-0d06692243c5" />
- | <img width="356" height="795" alt="Screenshot 2026-12-31 104031" src="https://github.com/user-attachments/assets/dcd47bd3-02ed-4ce2-8ce7-943fe0a0a21b" />
- | <img width="355" height="792" alt="Screenshot 2026-12-31 104114" src="https://github.com/user-attachments/assets/46def8d6-8221-4167-96c2-cc53e51461f2" />
- | <img width="357" height="780" alt="Screenshot 2026-12-31 104222" src="https://github.com/user-attachments/assets/73dba974-5824-4afb-bfb2-4bd962340265" />
- |
+| <img width="357" height="791" alt="Screenshot 2026-12-31 104001" src="https://github.com/user-attachments/assets/6b7a7518-6887-4405-9799-0d06692243c5" />| <img width="356" height="795" alt="Screenshot 2026-12-31 104031" src="https://github.com/user-attachments/assets/dcd47bd3-02ed-4ce2-8ce7-943fe0a0a21b" />| <img width="355" height="792" alt="Screenshot 2026-12-31 104114" src="https://github.com/user-attachments/assets/46def8d6-8221-4167-96c2-cc53e51461f2" />| <img width="357" height="780" alt="Screenshot 2026-12-31 104222" src="https://github.com/user-attachments/assets/73dba974-5824-4afb-bfb2-4bd962340265" />|
 
 ---
 
