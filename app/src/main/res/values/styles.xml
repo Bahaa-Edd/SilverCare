@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/navyPrimary</item>
+        <item name="colorPrimaryDark">@color/statusBarGray</item>
+        <item name="colorAccent">@color/greenCall</item>
+        <item name="android:windowBackground">@color/bgSilver</item>
+        <item name="android:statusBarColor">@color/statusBarGray</item>
+        <item name="android:textColor">@color/textMain</item>
+        <item name="android:textColorHint">@color/textHint</item>
+    </style>
+
+    <!-- Style de la Toolbar argentée avec texte et flèche retour bleu marine -->
+    <style name="ToolbarSilverTheme" parent="ThemeOverlay.AppCompat.Light">
+        <item name="colorControlNormal">@color/toolbarTextNavy</item>
+        <item name="android:textColorPrimary">@color/toolbarTextNavy</item>
+    </style>
+</resources>

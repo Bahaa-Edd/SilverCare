@@ -1,0 +1,57 @@
+@startuml
+title Diagramme de séquence - Rappels de médicaments
+
+actor "Personne âgée" as User
+participant "MainActivity" as Main
+participant "MedicationsActivity" as MedList
+participant "AddEditMedicationActivity" as MedForm
+participant "DatabaseHelper\n(SQLite v3)" as DB
+participant "AlarmHelper" as Helper
+participant "AlarmManager" as Alarm
+participant "MedicationReceiver\n(BroadcastReceiver)" as Receiver
+participant "NotificationManager" as Notif
+
+User -> Main : Appuie sur "Rappels médicaments"
+Main -> MedList : startActivity(Intent)
+MedList -> DB : getAllMedications()
+DB --> MedList : Liste triée par heure (ASC)
+MedList --> User : Affiche la liste des médicaments
+
+alt Ajouter ou Modifier un médicament
+    User -> MedList : Appuie sur "+ Ajouter" ou "Modifier"
+    MedList -> MedForm : startActivityForResult(Intent, Bundle)
+    User -> MedForm : Saisit nom, dose, heure (TimePicker)\net appuie sur "Enregistrer le rappel"
+    alt Champs vides
+        MedForm --> User : AlertDialog d'erreur
+    else Champs valides
+        MedForm -> DB : insertMedication() / updateMedication()
+        DB --> MedForm : id
+        MedForm -> Helper : scheduleAlarm(context, med)
+        Helper -> Alarm : setExactAndAllowWhileIdle(RTC_WAKEUP, PendingIntent)
+        MedForm --> MedList : setResult(RESULT_OK)
+        MedList -> DB : getAllMedications()
+        DB --> MedList : Liste mise à jour
+        MedList --> User : Affiche la liste mise à jour
+    end
+else Supprimer un médicament
+    User -> MedList : Appuie sur "Supprimer"
+    MedList --> User : AlertDialog de confirmation (OUI / NON)
+    alt Confirmé (OUI)
+        MedList -> Helper : cancelAlarm(context, id)
+        Helper -> Alarm : cancel(PendingIntent)
+        MedList -> DB : deleteMedication(id)
+        DB --> MedList : OK
+        MedList -> DB : getAllMedications()
+        DB --> MedList : Liste mise à jour
+        MedList --> User : Rafraîchit la liste + Toast
+    else Annulé (NON)
+        MedList --> User : Ferme la boîte de dialogue
+    end
+end
+
+Alarm -> Receiver : Déclenche onReceive() à l'heure choisie\n(même application fermée)
+Receiver -> Notif : createNotificationChannel() (API 26+)\n+ notify()
+Notif --> User : Notification de rappel affichée
+Receiver -> Helper : scheduleNextDayAlarm(context, med)
+Helper -> Alarm : setExactAndAllowWhileIdle(lendemain)
+@enduml

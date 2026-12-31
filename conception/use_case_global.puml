@@ -1,0 +1,40 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Personne âgée" as User
+actor "Système Android\n(Alarme & Téléphone)" as Sys
+
+rectangle "SilverCare" {
+    usecase "Consulter les médicaments" as UC1
+    usecase "Ajouter un médicament" as UC2
+    usecase "Modifier un médicament" as UC3
+    usecase "Supprimer un médicament" as UC4
+    usecase "Recevoir une notification\nde rappel" as UC5
+
+    usecase "Consulter les contacts\nd'urgence" as UC6
+    usecase "Ajouter un contact\nd'urgence" as UC7
+    usecase "Supprimer un contact\nd'urgence" as UC8
+    usecase "Ouvrir le numéroteur\ntéléphonique" as UC9
+
+    usecase "Enregistrer une mesure\n(tension / glycémie)" as UC10
+    usecase "Consulter l'historique\ndu journal de santé" as UC11
+}
+
+User --> UC1
+User --> UC2
+User --> UC3
+User --> UC4
+User --> UC6
+User --> UC7
+User --> UC8
+User --> UC9
+User --> UC10
+User --> UC11
+
+UC5 <-- Sys
+UC9 ..> Sys : ACTION_DIAL
+
+UC2 .> UC5 : <<include>>
+UC3 .> UC5 : <<include>>
+@enduml

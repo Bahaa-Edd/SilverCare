@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bgSilver">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar_journal"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@drawable/bg_toolbar_silver"
+        app:title="@string/title_journal"
+        app:titleTextColor="@color/toolbarTextNavy"
+        android:theme="@style/ToolbarSilverTheme"
+        android:elevation="2dp" />
+
+    <!-- Formulaire défilable si l'écran est petit -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1.2"
+        android:fadeScrollbars="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="16dp"
+            android:layout_margin="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/journal_form_title"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/navyPrimary"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_blood_pressure"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/textMain"
+                android:layout_marginBottom="4dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp">
+
+                <EditText
+                    android:id="@+id/et_systolic"
+                    android:layout_width="0dp"
+                    android:layout_height="56dp"
+                    android:layout_weight="1"
+                    android:hint="@string/hint_systolic"
+                    android:textColor="@color/textMain"
+                    android:textColorHint="@color/textHint"
+                    android:textSize="18sp"
+                    android:inputType="number"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:layout_marginEnd="8dp" />
+
+                <EditText
+                    android:id="@+id/et_diastolic"
+                    android:layout_width="0dp"
+                    android:layout_height="56dp"
+                    android:layout_weight="1"
+                    android:hint="@string/hint_diastolic"
+                    android:textColor="@color/textMain"
+                    android:textColorHint="@color/textHint"
+                    android:textSize="18sp"
+                    android:inputType="number"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp" />
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_blood_sugar"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/textMain"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/et_blood_sugar"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:hint="@string/hint_blood_sugar"
+                android:textColor="@color/textMain"
+                android:textColorHint="@color/textHint"
+                android:textSize="18sp"
+                android:inputType="number"
+                android:background="@drawable/bg_input"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/label_health_date"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/textMain" />
+
+            <DatePicker
+                android:id="@+id/dp_health_date"
+                android:layout_width="wrap_content"
+                android:layout_height="120dp"
+                android:layout_gravity="center_horizontal"
+                android:datePickerMode="spinner"
+                android:calendarViewShown="false"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/btn_save_entry"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:text="@string/btn_save_entry"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:background="@drawable/btn_primary" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/journal_history_title"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/textMain"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="6dp" />
+
+    <TextView
+        android:id="@+id/tv_journal_empty"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.8"
+        android:text="@string/journal_empty"
+        android:textSize="18sp"
+        android:textColor="@color/textSecondary"
+        android:gravity="center"
+        android:padding="16dp"
+        android:visibility="gone" />
+
+    <ListView
+        android:id="@+id/lv_health_history"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.8"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="10dp"
+        android:clipToPadding="false"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="12dp" />
+
+</LinearLayout>

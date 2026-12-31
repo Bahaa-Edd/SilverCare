@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SilverCare</string>
+    <string name="home_subtitle">Choisissez une action</string>
+
+    <string name="btn_medications">Rappels médicaments</string>
+    <string name="btn_contacts">Contacts d\'urgence</string>
+    <string name="btn_journal">Journal de santé</string>
+
+    <string name="title_contacts">Contacts d\'urgence</string>
+    <string name="contacts_form_title">Ajouter un contact</string>
+    <string name="hint_contact_name">Nom (ex : Dr. Ben Ali, Ma fille)</string>
+    <string name="hint_contact_phone">Numéro de téléphone</string>
+    <string name="label_contact_type">Type de contact :</string>
+    <string name="type_family">Famille</string>
+    <string name="type_doctor">Médecin</string>
+    <string name="btn_save_contact">Enregistrer le contact</string>
+    <string name="contacts_list_title">Mes contacts enregistrés</string>
+    <string name="contacts_empty">Aucun contact enregistré pour le moment.</string>
+    <string name="btn_call">APPELER</string>
+    <string name="btn_delete">Supprimer</string>
+
+    <string name="error_title">Attention</string>
+    <string name="error_empty_contact">Veuillez saisir le nom et le numéro de téléphone.</string>
+    <string name="confirm_delete_title">Supprimer le contact</string>
+    <string name="btn_yes">OUI</string>
+    <string name="btn_no">NON</string>
+    <string name="btn_ok">OK</string>
+    <string name="toast_contact_saved">Contact enregistré !</string>
+    <string name="toast_contact_deleted">Contact supprimé.</string>
+    <string name="toast_feature_soon">Cette fonctionnalité sera ajoutée à la prochaine étape.</string>
+    <string name="toast_no_dialer">Aucune application Téléphone disponible.</string>
+
+    <!-- Médicaments -->
+    <string name="title_medications">Rappels médicaments</string>
+    <string name="title_add_med">Ajouter un médicament</string>
+    <string name="title_edit_med">Modifier le médicament</string>
+    <string name="btn_add_med">+ Ajouter un médicament</string>
+    <string name="label_med_name">Nom du médicament</string>
+    <string name="hint_med_name">Ex : Doliprane</string>
+    <string name="label_med_dose">Dose</string>
+    <string name="hint_med_dose">Ex : 1 comprimé</string>
+    <string name="label_med_time">Heure du rappel quotidien</string>
+    <string name="btn_save_med">Enregistrer le rappel</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_edit">Modifier</string>
+    <string name="meds_empty">Aucun rappel enregistré pour le moment.</string>
+    <string name="error_empty_med">Veuillez saisir le nom et la dose du médicament.</string>
+    <string name="confirm_delete_med_title">Supprimer le rappel</string>
+    <string name="toast_med_deleted">Rappel supprimé et alarme annulée.</string>
+
+    <!-- Journal de santé -->
+    <string name="title_journal">Journal de santé</string>
+    <string name="journal_form_title">Nouvelle mesure</string>
+    <string name="label_blood_pressure">Tension artérielle (mmHg)</string>
+    <string name="hint_systolic">Systolique (ex : 120)</string>
+    <string name="hint_diastolic">Diastolique (ex : 80)</string>
+    <string name="label_blood_sugar">Glycémie (mg/dL)</string>
+    <string name="hint_blood_sugar">Ex : 100</string>
+    <string name="label_health_date">Date de la mesure</string>
+    <string name="btn_save_entry">Enregistrer la mesure</string>
+    <string name="journal_history_title">Historique des mesures</string>
+    <string name="journal_empty">Aucune mesure enregistrée pour le moment.</string>
+    <string name="error_empty_journal">Veuillez saisir au moins une mesure (tension ou glycémie).</string>
+    <string name="error_incomplete_bp">Veuillez saisir les deux valeurs de tension (systolique et diastolique).</string>
+    <string name="error_invalid_bp">Valeurs de tension invalides (doivent être positives et systolique &gt; diastolique).</string>
+    <string name="error_invalid_sugar">Valeur de glycémie invalide (doit être comprise entre 1 et 1000 mg/dL).</string>
+    <string name="error_invalid_number">Veuillez saisir des nombres entiers valides.</string>
+    <string name="toast_entry_saved">Mesure enregistrée !</string>
+</resources>

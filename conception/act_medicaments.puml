@@ -1,0 +1,38 @@
+@startuml
+title Diagramme d'activité - Rappels de médicaments
+
+start
+:Ouvrir l'écran "Rappels médicaments";
+:Charger les médicaments depuis SQLite (tri heure ASC);
+:Afficher la liste;
+
+switch (Action choisie ?)
+case (Ajouter / Modifier)
+    :Ouvrir AddEditMedicationActivity;
+    :Saisir nom, dose et heure (TimePicker spinner);
+    :Cliquer sur "Enregistrer le rappel";
+    if (Nom et dose renseignés ?) then (oui)
+        :Insérer ou mettre à jour dans SQLite;
+        :Appeler AlarmHelper.scheduleAlarm();
+        :Retourner RESULT_OK et rafraîchir la liste;
+    else (non)
+        :Afficher AlertDialog d'erreur;
+    endif
+case (Supprimer)
+    :Afficher AlertDialog (OUI / NON);
+    if (Confirmé ?) then (oui)
+        :Appeler AlarmHelper.cancelAlarm();
+        :Supprimer de SQLite;
+        :Rafraîchir la liste + Toast;
+    else (non)
+        :Annuler la suppression;
+    endif
+case (Heure atteinte)
+    :MedicationReceiver.onReceive();
+    :Créer NotificationChannel (API 26+);
+    :Afficher la notification haute priorité;
+    :Reprogrammer l'alarme pour le lendemain;
+endswitch
+
+stop
+@enduml

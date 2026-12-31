@@ -1,0 +1,27 @@
+@startuml
+title Diagramme d'activité - Journal de santé
+
+start
+:Ouvrir l'écran "Journal de santé";
+:Charger l'historique depuis SQLite\n(ORDER BY date_iso DESC, id DESC);
+:Afficher le formulaire et la ListView;
+
+:Saisir tension (systolique / diastolique en mmHg)\net/ou glycémie (en mg/dL);
+:Choisir la date via DatePicker (spinner);
+:Cliquer sur "Enregistrer la mesure";
+
+if (Au moins une mesure saisie ?) then (oui)
+    if (Tension complète et valeurs entières valides ?) then (oui)
+        :Convertir la date au format ISO (YYYY-MM-DD);
+        :Enregistrer dans SQLite;
+        :Recharger l'historique (plus récent en premier);
+        :Afficher un Toast de confirmation;
+    else (non)
+        :Afficher AlertDialog d'erreur;
+    endif
+else (non)
+    :Afficher AlertDialog d'erreur;
+endif
+
+stop
+@enduml

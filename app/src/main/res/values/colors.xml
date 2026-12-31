@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thème argenté SilverCare -->
+    <color name="bgSilver">#C9CDD3</color>
+    <color name="cardWhite">#FFFFFF</color>
+    <color name="cardBorder">#9FA6B0</color>
+
+    <!-- Barre d'outils argent métallisé et barre d'état gris foncé -->
+    <color name="toolbarTop">#E4E7EB</color>
+    <color name="toolbarBottom">#AEB4BC</color>
+    <color name="toolbarTextNavy">#14283F</color>
+    <color name="statusBarGray">#4A5058</color>
+
+    <!-- Boutons (inchangés : bleu marine, vert, rouge, gris ardoise) -->
+    <color name="navyPrimary">#1F3A5F</color>
+    <color name="navyPrimaryDark">#162943</color>
+
+    <color name="greenCall">#1B5E20</color>
+    <color name="greenCallPressed">#124116</color>
+
+    <color name="redDelete">#B71C1C</color>
+    <color name="redDeletePressed">#881414</color>
+
+    <color name="graySecondary">#546E7A</color>
+    <color name="graySecondaryPressed">#3D5059</color>
+
+    <!-- Textes contrastés -->
+    <color name="textMain">#1A1A1A</color>
+    <color name="textSecondary">#30343A</color>
+    <color name="textHint">#4E555E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="badgeBg">#DCE1E7</color>
+
+    <!-- Alias de compatibilité -->
+    <color name="colorPrimary">@color/navyPrimary</color>
+    <color name="colorPrimaryDark">@color/statusBarGray</color>
+    <color name="colorAccent">@color/greenCall</color>
+    <color name="bgLight">@color/bgSilver</color>
+    <color name="cardBg">@color/cardWhite</color>
+    <color name="textDark">@color/textMain</color>
+    <color name="textMuted">@color/textSecondary</color>
+    <color name="btnCallGreen">@color/greenCall</color>
+    <color name="btnDeleteRed">@color/redDelete</color>
+    <color name="btnSecondaryGray">@color/graySecondary</color>
+    <color name="btnDisabledGray">#6C757D</color>
+</resources>

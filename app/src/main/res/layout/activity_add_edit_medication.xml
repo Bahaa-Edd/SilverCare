@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bgSilver">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar_add_edit_med"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@drawable/bg_toolbar_silver"
+        app:title="@string/title_add_med"
+        app:titleTextColor="@color/toolbarTextNavy"
+        android:theme="@style/ToolbarSilverTheme"
+        android:elevation="2dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_med_name"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/textMain"
+                    android:layout_marginBottom="4dp" />
+
+                <EditText
+                    android:id="@+id/et_med_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:hint="@string/hint_med_name"
+                    android:textColor="@color/textMain"
+                    android:textColorHint="@color/textHint"
+                    android:textSize="18sp"
+                    android:inputType="textCapSentences"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:layout_marginBottom="14dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_med_dose"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/textMain"
+                    android:layout_marginBottom="4dp" />
+
+                <EditText
+                    android:id="@+id/et_med_dose"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:hint="@string/hint_med_dose"
+                    android:textColor="@color/textMain"
+                    android:textColorHint="@color/textHint"
+                    android:textSize="18sp"
+                    android:inputType="text"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:layout_marginBottom="14dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_med_time"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/textMain"
+                    android:layout_marginBottom="6dp" />
+
+                <TimePicker
+                    android:id="@+id/tp_med_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:timePickerMode="spinner"
+                    android:layout_marginBottom="18dp" />
+
+                <Button
+                    android:id="@+id/btn_save_med"
+                    android:layout_width="match_parent"
+                    android:layout_height="64dp"
+                    android:text="@string/btn_save_med"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:background="@drawable/btn_primary"
+                    android:layout_marginBottom="12dp" />
+
+                <Button
+                    android:id="@+id/btn_cancel_med"
+                    android:layout_width="match_parent"
+                    android:layout_height="58dp"
+                    android:text="@string/btn_cancel"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:background="@drawable/btn_secondary" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>
